@@ -5,6 +5,8 @@ var unique = require('array-unique')
 var esc = require('escape-regexp')
 
 symbols.GHC = '₵'
+symbols.BGN = [symbols.BGN, 'ЛВ']
+symbols.AED = 'AED'
 symbols.CHF = [symbols.CHF, 'Fr']
 
 var noncents = (function () {
